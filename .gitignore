@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/.venv/
+venv/
+.env
+.env.*
+
+# Build outputs
+frontend/dist/
+frontend/build/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/saves/
+backend/.pytest_cache/
+backend/.mypy_cache/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local data
+*.sqlite3
+*.db
